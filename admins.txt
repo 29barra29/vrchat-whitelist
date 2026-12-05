@@ -1,16 +1,17 @@
 [OWNER]
 DerBarra
 Ghosty_04
-
-[HEADMOD]
+[CO OWNER]
 _Flexy_
 Berlin ElCativo
 
-[MOD]
-Itania
+[ADMIN]
+Mlss_Mia
 alex28_NL
 Josh2727
-Mlss_Mia
+
+[MOD]
+Itania
 LeahRex0512
 ameisne231
 Elden_Wing1997
@@ -19,5 +20,3 @@ Elden_Wing1997
 ¥asuna¥
 FluffySky20
 Gracuus
-
-[MASKOTTCHEN]
