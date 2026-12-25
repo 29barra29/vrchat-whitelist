@@ -8,7 +8,6 @@ Berlin ElCativo
 
 [ADMIN]
 Mlss_Mia
-alex28_NL
 Josh2727
 
 [MOD]
